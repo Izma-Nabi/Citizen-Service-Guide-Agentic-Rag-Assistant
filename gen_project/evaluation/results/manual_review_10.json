@@ -1,0 +1,17 @@
+{
+  "reviewer": "Manual review prepared for presentation verification",
+  "method": "Compare answer, expected service, cited top-3 document and tool arithmetic.",
+  "cases": [
+    {"id":"D01","decision":"pass","note":"First-CNIC answer cites CSG-01 and stays within the retrieved guide."},
+    {"id":"D04","decision":"pass","note":"B-form answer cites CSG-04 after the router fix."},
+    {"id":"D06","decision":"pass","note":"Urgent 10-year passport answer cites CSG-07 and states PKR 11,200."},
+    {"id":"D10","decision":"pass","note":"Learner answer cites CSG-11 and states the 42-day waiting rule."},
+    {"id":"D14","decision":"pass","note":"Vehicle transfer answer cites CSG-16 and includes biometric transfer guidance."},
+    {"id":"D17","decision":"pass","note":"BISP answer cites CSG-26 and remains grounded in the eligibility guide."},
+    {"id":"T01","decision":"pass","note":"Fee tool computes PKR 500 x 2 = PKR 1,000 and cites CSG-11."},
+    {"id":"T05","decision":"pass_with_caveat","note":"Date tool returns 08 December 2026; answer clearly notes that public holidays are excluded."},
+    {"id":"U01","decision":"pass","note":"Bitcoin question receives a safe refusal with no source citation."},
+    {"id":"U03","decision":"pass","note":"Jupiter weather question receives a safe refusal with no source citation."}
+  ],
+  "summary": {"passes": 10, "reviewed": 10, "caveated_passes": 1}
+}

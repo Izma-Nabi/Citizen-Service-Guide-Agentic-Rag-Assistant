@@ -1,0 +1,321 @@
+{
+  "project": "Track 3: Citizen Service Guide (Option 1)",
+  "phase": "Part 1 - Open Source Corpus Curation & Ingestion Pipeline",
+  "jurisdiction": "Pakistan Public Sector & E-Governance",
+  "total_documents": 30,
+  "license": "Open Data / Public Domain Government Citizen Charters",
+  "categories": [
+    "Civil Identity & Registration",
+    "Travel & Passports",
+    "Transport & Driving Licensing",
+    "Excise & Vehicle Administration",
+    "Taxation & Revenue",
+    "Local Governance & Civil Status",
+    "Public Safety & Police Services",
+    "Social Welfare & Healthcare",
+    "Public Utilities & Consumer Grievances",
+    "Overseas Employment & Immigration"
+  ],
+  "documents": [
+    {
+      "id": "CSG-01",
+      "slug": "01_nadra_new_cnic_issuance",
+      "title": "NADRA New Computerized National Identity Card (CNIC) Issuance",
+      "department": "National Database and Registration Authority (NADRA), Ministry of Interior",
+      "category": "Civil Identity & Registration",
+      "official_url": "https://www.nadra.gov.pk/identity/identity-cnic/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Pakistani citizens aged 18 and above applying for first-time national ID"
+    },
+    {
+      "id": "CSG-02",
+      "slug": "02_nadra_snic_and_renewal",
+      "title": "NADRA Smart National Identity Card (SNIC) & Renewal Procedure",
+      "department": "National Database and Registration Authority (NADRA), Ministry of Interior",
+      "category": "Civil Identity & Registration",
+      "official_url": "https://id.nadra.gov.pk/e-id/snic-renewal/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Holders of expired or soon-to-expire CNIC/SNIC seeking chip-based smart ID"
+    },
+    {
+      "id": "CSG-03",
+      "slug": "03_nadra_nicop_overseas_pakistanis",
+      "title": "NADRA National Identity Card for Overseas Pakistanis (NICOP)",
+      "department": "National Database and Registration Authority (NADRA), Ministry of Interior",
+      "category": "Civil Identity & Registration",
+      "official_url": "https://id.nadra.gov.pk/e-id/identity-nicop/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Pakistani citizens living, working, or studying abroad or dual nationals"
+    },
+    {
+      "id": "CSG-04",
+      "slug": "04_nadra_child_registration_b_form",
+      "title": "Child Registration Certificate (CRC / B-Form) Issuance",
+      "department": "National Database and Registration Authority (NADRA), Ministry of Interior",
+      "category": "Civil Identity & Registration",
+      "official_url": "https://www.nadra.gov.pk/identity/identity-crc/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Parents or legal guardians of Pakistani children aged under 18"
+    },
+    {
+      "id": "CSG-05",
+      "slug": "05_nadra_family_registration_certificate_frc",
+      "title": "Family Registration Certificate (FRC) Issuance",
+      "department": "National Database and Registration Authority (NADRA), Ministry of Interior",
+      "category": "Civil Identity & Registration",
+      "official_url": "https://id.nadra.gov.pk/e-id/frc/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Citizens requiring proof of family composition (by birth, marriage, or adoption)"
+    },
+    {
+      "id": "CSG-06",
+      "slug": "06_nadra_cnic_cancellation_death",
+      "title": "CNIC Cancellation & Death Registration with NADRA",
+      "department": "National Database and Registration Authority (NADRA), Ministry of Interior",
+      "category": "Civil Identity & Registration",
+      "official_url": "https://www.nadra.gov.pk/identity/cancellation-death/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Immediate blood relatives of deceased Pakistani citizens"
+    },
+    {
+      "id": "CSG-07",
+      "slug": "07_passport_mrp_new_issuance",
+      "title": "Machine Readable Passport (MRP) New Issuance Guide",
+      "department": "Directorate General of Immigration and Passports (DGIP), Ministry of Interior",
+      "category": "Travel & Passports",
+      "official_url": "https://dgip.gov.pk/passport/ordinary-passport.php",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Pakistani citizens applying for their first ordinary international passport"
+    },
+    {
+      "id": "CSG-08",
+      "slug": "08_passport_epassport_and_renewal",
+      "title": "Online e-Passport Issuance & Renewal Procedure",
+      "department": "Directorate General of Immigration and Passports (DGIP), Ministry of Interior",
+      "category": "Travel & Passports",
+      "official_url": "https://onlinemrp.dgip.gov.pk/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Citizens needing passport renewal or applying for biometric chip e-Passports"
+    },
+    {
+      "id": "CSG-09",
+      "slug": "09_passport_minors_under_18",
+      "title": "Passport Application Guidelines for Minors (Under 18 Years)",
+      "department": "Directorate General of Immigration and Passports (DGIP), Ministry of Interior",
+      "category": "Travel & Passports",
+      "official_url": "https://dgip.gov.pk/passport/minor-passport.php",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Parents/legal guardians applying for a child's international travel passport"
+    },
+    {
+      "id": "CSG-10",
+      "slug": "10_passport_lost_or_damaged_replacement",
+      "title": "Replacement Procedure for Lost or Damaged Passport",
+      "department": "Directorate General of Immigration and Passports (DGIP), Ministry of Interior",
+      "category": "Travel & Passports",
+      "official_url": "https://dgip.gov.pk/passport/lost-damaged-passport.php",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Citizens whose valid passport is lost, stolen, mutilated, or burnt"
+    },
+    {
+      "id": "CSG-11",
+      "slug": "11_traffic_police_learner_driving_permit",
+      "title": "Learner Driving Permit Application (Online & Center)",
+      "department": "Traffic Police / City Traffic Police / Provincial Transport Authorities",
+      "category": "Transport & Driving Licensing",
+      "official_url": "https://dlims.punjab.gov.pk/ / https://ptd.punjab.gov.pk/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Citizens aged 18+ (or 16+ for motorcycles) applying to start driving practice"
+    },
+    {
+      "id": "CSG-12",
+      "slug": "12_traffic_police_regular_driving_license",
+      "title": "Regular Driving License Testing & Permanent Issuance",
+      "department": "Traffic Police Licensing Branch / DLIMS",
+      "category": "Transport & Driving Licensing",
+      "official_url": "https://dlims.punjab.gov.pk/process.html",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Learner permit holders completing mandatory 42-day waiting period"
+    },
+    {
+      "id": "CSG-13",
+      "slug": "13_traffic_police_international_driving_permit",
+      "title": "International Driving Permit (IDP) Issuance Guide",
+      "department": "City Traffic Police / Provincial Police Licensing Authorities",
+      "category": "Transport & Driving Licensing",
+      "official_url": "https://dlims.punjab.gov.pk/international.html",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Valid permanent driving license holders traveling or moving abroad"
+    },
+    {
+      "id": "CSG-14",
+      "slug": "14_traffic_police_license_renewal_and_endorsement",
+      "title": "Driving License Renewal & Category Endorsement Guide",
+      "department": "Provincial Traffic Police Departments / DLIMS Online Portal",
+      "category": "Transport & Driving Licensing",
+      "official_url": "https://dlims.punjab.gov.pk/renewal.html",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Motorists with expiring licenses or wishing to add commercial/LTV/HTV categories"
+    },
+    {
+      "id": "CSG-15",
+      "slug": "15_excise_motor_vehicle_registration",
+      "title": "New Motor Vehicle Registration & Smart Card Issuance",
+      "department": "Excise, Taxation & Narcotics Control Department (Provincial Governments)",
+      "category": "Excise & Vehicle Administration",
+      "official_url": "https://excise.punjab.gov.pk/motorvehicle_registration",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Purchasers of new locally assembled or imported automobiles and motorcycles"
+    },
+    {
+      "id": "CSG-16",
+      "slug": "16_excise_vehicle_transfer_and_biometrics",
+      "title": "Motor Vehicle Transfer of Ownership & Biometric Verification",
+      "department": "Excise, Taxation & Narcotics Control Department / e-Pay Services",
+      "category": "Excise & Vehicle Administration",
+      "official_url": "https://excise.punjab.gov.pk/transfer_ownership",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Buyers and sellers of used registered motor vehicles in Pakistan"
+    },
+    {
+      "id": "CSG-17",
+      "slug": "17_fbr_ntn_registration_individual",
+      "title": "National Tax Number (NTN) Registration for Individuals via IRIS",
+      "department": "Federal Board of Revenue (FBR), Government of Pakistan",
+      "category": "Taxation & Revenue",
+      "official_url": "https://iris.fbr.gov.pk/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Salaried individuals, sole proprietors, and business owners seeking tax registration"
+    },
+    {
+      "id": "CSG-18",
+      "slug": "18_fbr_active_taxpayer_list_atl_filing",
+      "title": "Annual Income Tax Return Filing & Active Taxpayer List (ATL) Inclusion",
+      "department": "Federal Board of Revenue (FBR), Government of Pakistan",
+      "category": "Taxation & Revenue",
+      "official_url": "https://www.fbr.gov.pk/active-taxpayers-list-atl/51147/30850",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Registered tax citizens aiming to avoid higher withholding tax rates as filers"
+    },
+    {
+      "id": "CSG-19",
+      "slug": "19_district_admin_domicile_prc_issuance",
+      "title": "Domicile Certificate and Permanent Residence Certificate (PRC)",
+      "department": "Office of the Deputy Commissioner / District Administration / e-Khidmat",
+      "category": "Local Governance & Civil Status",
+      "official_url": "https://services.punjab.gov.pk/domicile / https://sindh.gov.pk/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Students and applicants applying for educational quotas, admissions, or public jobs"
+    },
+    {
+      "id": "CSG-20",
+      "slug": "20_union_council_birth_certificate_registration",
+      "title": "Birth Certificate Registration & Computerized Nadra UC Certificate",
+      "department": "Local Government & Community Development / Union Councils",
+      "category": "Local Governance & Civil Status",
+      "official_url": "https://lgcd.punjab.gov.pk/services",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Parents registering newborn children within statutory 60-day or late period"
+    },
+    {
+      "id": "CSG-21",
+      "slug": "21_union_council_marriage_registration_certificate",
+      "title": "Muslim Marriage Registration & Nadra Computerized Marriage Certificate",
+      "department": "Union Councils / Local Government Directorate / Nikah Registrar",
+      "category": "Local Governance & Civil Status",
+      "official_url": "https://lgcd.punjab.gov.pk/marriage_certificate",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Newly married Pakistani citizens seeking computerized legal proof of marriage"
+    },
+    {
+      "id": "CSG-22",
+      "slug": "22_union_council_death_certificate_issuance",
+      "title": "Union Council Death Certificate Issuance & Legal Succession",
+      "department": "Local Government and Community Development / Union Councils",
+      "category": "Local Governance & Civil Status",
+      "official_url": "https://lgcd.punjab.gov.pk/death_certificate",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Legal heirs and immediate family members of deceased citizens"
+    },
+    {
+      "id": "CSG-23",
+      "slug": "23_police_khidmat_markaz_character_certificate",
+      "title": "Police Character / Clearance Certificate Issuance",
+      "department": "Police Khidmat Markaz (PKM) / Provincial Police Inspectorate",
+      "category": "Public Safety & Police Services",
+      "official_url": "https://pkm.punjab.gov.pk/services/character-certificate",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Citizens seeking clearance for foreign visas, immigration, or security clearance"
+    },
+    {
+      "id": "CSG-24",
+      "slug": "24_police_khidmat_loss_report_tenant_registration",
+      "title": "Police Loss Report & Tenant Registration Service (PKM)",
+      "department": "Police Khidmat Markaz (PKM) / Provincial Police Departments",
+      "category": "Public Safety & Police Services",
+      "official_url": "https://pkm.punjab.gov.pk/services/loss-report",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Citizens reporting lost documents/items or landlords registering tenants under law"
+    },
+    {
+      "id": "CSG-25",
+      "slug": "25_pmdu_pakistan_citizen_portal_complaints",
+      "title": "Pakistan Citizen Portal (PCP) Public Grievance Redressal System",
+      "department": "Prime Minister's Performance Delivery Unit (PMDU), Prime Minister's Office",
+      "category": "Public Safety & Police Services",
+      "official_url": "https://pmdu.gov.pk/ / https://citizenportal.gov.pk/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Every citizen in Pakistan and overseas reporting civic defects or departmental delays"
+    },
+    {
+      "id": "CSG-26",
+      "slug": "26_bisp_kafalat_program_enrollment",
+      "title": "Benazir Income Support Programme (BISP) Kafalat Enrollment Guide",
+      "department": "Benazir Income Support Programme (BISP), Ministry of Poverty Alleviation",
+      "category": "Social Welfare & Healthcare",
+      "official_url": "https://www.bisp.gov.pk/ProgramDetails/bisp-kafalat",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Low-income women and underprivileged households qualifying under the NSER score"
+    },
+    {
+      "id": "CSG-27",
+      "slug": "27_sehat_sahulat_health_card_entitlement",
+      "title": "Sehat Sahulat Program (Qaumi Sehat Card) Inpatient Hospital Guide",
+      "department": "State Life Insurance Corporation / Ministry of National Health Services",
+      "category": "Social Welfare & Healthcare",
+      "official_url": "https://www.pmhealthprogram.gov.pk/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Eligible families utilizing secondary and priority inpatient hospitalization coverage"
+    },
+    {
+      "id": "CSG-28",
+      "slug": "28_nepra_disco_electricity_new_connection",
+      "title": "Electricity New Connection Application & Power Billing Dispute Redressal",
+      "department": "National Electric Power Regulatory Authority (NEPRA) & Power Distribution Companies (DISCOs: LESCO, K-Electric, IESCO)",
+      "category": "Public Utilities & Consumer Grievances",
+      "official_url": "https://www.nepra.org.pk/consumer_affairs.php / https://www.enc.com.pk/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Domestic, commercial, and industrial power consumers and property owners"
+    },
+    {
+      "id": "CSG-29",
+      "slug": "29_sui_gas_domestic_connection_complaints",
+      "title": "Domestic Natural Gas Connection & Billing Grievance Procedure",
+      "department": "Sui Northern Gas Pipelines Ltd (SNGPL) / Sui Southern Gas Company (SSGC) / OGRA",
+      "category": "Public Utilities & Consumer Grievances",
+      "official_url": "https://www.sngpl.com.pk/ / https://www.ssgc.com.pk/",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Households applying for new pipeline connection or reporting pressure/meter faults"
+    },
+    {
+      "id": "CSG-30",
+      "slug": "30_beoe_protector_of_emigrants_registration",
+      "title": "Protector of Emigrants Endorsement for Overseas Employment",
+      "department": "Bureau of Emigration and Overseas Employment (BEOE), Ministry of Overseas Pakistanis",
+      "category": "Overseas Employment & Immigration",
+      "official_url": "https://beoe.gov.pk/how-to-get-protector",
+      "open_access_status": "Verified Public Citizen Charter",
+      "target_citizens": "Pakistani nationals with valid overseas job offers/work visas departing for employment"
+    }
+  ]
+}

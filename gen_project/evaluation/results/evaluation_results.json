@@ -1,0 +1,1422 @@
+{
+  "test_questions": 30,
+  "document_questions": 18,
+  "tool_questions": 8,
+  "unanswerable_questions": 4,
+  "judge_mode": "deterministic grounded rubric; Gemini hook available when an API key is supplied",
+  "summary": {
+    "V1_closed_book": {
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2.13,
+      "faithfulness_1_5": 1.53,
+      "tool_accuracy": 0,
+      "refusal_accuracy": 1
+    },
+    "V2_AskAgent_RAG": {
+      "recall_at_3": 0.308,
+      "correctness_1_5": 2.13,
+      "faithfulness_1_5": 1.67,
+      "tool_accuracy": 0,
+      "refusal_accuracy": 0.25
+    },
+    "V3_AskAgent_CRAG": {
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_accuracy": 1,
+      "refusal_accuracy": 1
+    }
+  },
+  "rows": [
+    {
+      "id": "D01",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "How do I apply for my first CNIC through NADRA?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D01",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "How do I apply for my first CNIC through NADRA?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-02",
+        "CSG-17",
+        "CSG-16"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Smart National Identity Card (SNIC) & Card Renewal** (CSG-02) under **Civil Identity & Registration**.  Pakistani citizens can renew an expired or expiring CNIC/SNIC online using the Pak-ID web portal (id.nadra.gov.pk) or the Pak-ID mobile app."
+    },
+    {
+      "id": "D01",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "How do I apply for my first CNIC through NADRA?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-01",
+        "CSG-05",
+        "CSG-08"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Computerized National Identity Card (CNIC) - First-Time Issuance** (CSG-01) under **Civil Identity & Registration**.  First-time CNIC applications require in-person physical appearance at a NADRA Registration Center (NRC) or Mega Center because"
+    },
+    {
+      "id": "D02",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "What documents are needed to renew an expired CNIC?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D02",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "What documents are needed to renew an expired CNIC?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-08",
+        "CSG-27",
+        "CSG-25"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Online e-Passport Issuance & Renewal Procedure** (CSG-08) under **Travel & Passports**.  Existing passport holders can renew their passport online at onlinemrp.dgip.gov.pk. Upload scanned CNIC, previous passport pages, photo, and 600 DPI finger"
+    },
+    {
+      "id": "D02",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "What documents are needed to renew an expired CNIC?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-14",
+        "CSG-02",
+        "CSG-12"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Driving License Renewal & Endorsement of Additional Vehicle Categories** (CSG-14) under **Transport & Driving Licensing**.  - **Original Expired / Expiring Driving License.** - **Original Valid CNIC** and one photocopy. - Medical Fitness Certif"
+    },
+    {
+      "id": "D03",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "How can an overseas Pakistani apply for NICOP?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D03",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "How can an overseas Pakistani apply for NICOP?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-02",
+        "CSG-17",
+        "CSG-16"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Smart National Identity Card (SNIC) & Card Renewal** (CSG-02) under **Civil Identity & Registration**.  Pakistani citizens can renew an expired or expiring CNIC/SNIC online using the Pak-ID web portal (id.nadra.gov.pk) or the Pak-ID mobile app."
+    },
+    {
+      "id": "D03",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "How can an overseas Pakistani apply for NICOP?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-03",
+        "CSG-03",
+        "CSG-23"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **National Identity Card for Overseas Pakistanis (NICOP)** (CSG-03) under **Civil Identity & Registration**.  1. Access `https://id.nadra.gov.pk/` and sign in. 2. Select `New Application` -> `National Identity Card for Overseas Pakistanis (NICOP)"
+    },
+    {
+      "id": "D04",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "What is required for a child's B-form registration?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D04",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "What is required for a child's B-form registration?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-17",
+        "CSG-01",
+        "CSG-23"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **National Tax Number (NTN) Registration for Individuals via IRIS** (CSG-17) under **Taxation & Revenue**.  For individuals, the 13-digit CNIC is the NTN. Registration on FBR IRIS (iris.fbr.gov.pk) is completely free (PKR 0). Requires CNIC, perso"
+    },
+    {
+      "id": "D04",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "What is required for a child's B-form registration?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-04",
+        "CSG-04",
+        "CSG-04"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Child Registration Certificate (CRC / B-Form)** (CSG-04) under **Civil Identity & Registration**.  The Child Registration Certificate (CRC), popularly known as the **B-Form**, is the official government document registering the birth and identi"
+    },
+    {
+      "id": "D05",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "How can I obtain a Family Registration Certificate FRC?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D05",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "How can I obtain a Family Registration Certificate FRC?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-12",
+        "CSG-23",
+        "CSG-11"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Permanent Regular Driving License (Test & Issuance)** (CSG-12) under **Transport & Driving Licensing**.  Candidates who completed the 42-day learner period undergo a computerized traffic sign test (E-Sign) scoring at least 80%, followed by a pr"
+    },
+    {
+      "id": "D05",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "How can I obtain a Family Registration Certificate FRC?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-05",
+        "CSG-05",
+        "CSG-05"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Family Registration Certificate (FRC)** (CSG-05) under **Civil Identity & Registration**.  A Family Registration Certificate (FRC) is an official mechanism that provides authenticated proof of family composition and lineage recorded in the NADR"
+    },
+    {
+      "id": "D06",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "What is the urgent fee and procedure for a 10 year passport?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D06",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "What is the urgent fee and procedure for a 10 year passport?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-01",
+        "CSG-08",
+        "CSG-07"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Computerized National Identity Card (CNIC) - First-Time Issuance** (CSG-01) under **Civil Identity & Registration**.  The Computerized National Identity Card (CNIC) is the primary identification document for citizens of Pakistan aged 18 and old"
+    },
+    {
+      "id": "D06",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "What is the urgent fee and procedure for a 10 year passport?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-07",
+        "CSG-08",
+        "CSG-09"
+      ],
+      "answer_preview": "### Calculator results - Verified fee: PKR 11,200 x 1 = **PKR 11,200** [CSG-07]  ### \ud83d\udccc Direct Summary Guidance for **Machine Readable Passport (MRP) - First Time Ordinary Issuance** (CSG-07) under **Travel & Passports**.  *Fees vary based on page count (36, 72, or 100 pages) and "
+    },
+    {
+      "id": "D07",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "Can I renew my passport and apply for an e-passport?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D07",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "Can I renew my passport and apply for an e-passport?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-08",
+        "CSG-25",
+        "CSG-02"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Online e-Passport Issuance & Renewal Procedure** (CSG-08) under **Travel & Passports**.  Existing passport holders can renew their passport online at onlinemrp.dgip.gov.pk. Upload scanned CNIC, previous passport pages, photo, and 600 DPI finger"
+    },
+    {
+      "id": "D07",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "Can I renew my passport and apply for an e-passport?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-08",
+        "CSG-08",
+        "CSG-08"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Online e-Passport Issuance & Passport Renewal Portal** (CSG-08) under **Travel & Passports**.  The e-Passport (Electronic Passport) is Pakistan\u2019s latest biometric travel document equipped with an embedded contactless microchip storing the holde"
+    },
+    {
+      "id": "D08",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "Which documents are required for a minor's passport?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D08",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "Which documents are required for a minor's passport?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-23",
+        "CSG-08",
+        "CSG-01"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Police Character / Clearance Certificate Issuance** (CSG-23) under **Public Safety & Police Services**.  Police Character Certificate issued at Police Khidmat Markaz (PKM) after PSRMS database check and local police station field inquiry. Requi"
+    },
+    {
+      "id": "D08",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "Which documents are required for a minor's passport?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-09",
+        "CSG-09",
+        "CSG-09"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Minor Passport Issuance (Children under 18 years of age)** (CSG-09) under **Travel & Passports**.  - **Under 15 Years of Age:** Minors under 15 years can only be issued a passport with **5 Years Maximum Validity** (10-year passports are not per"
+    },
+    {
+      "id": "D09",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "What should I do if my passport is lost or damaged?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D09",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "What should I do if my passport is lost or damaged?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-25",
+        "CSG-01",
+        "CSG-08"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Pakistan Citizen Portal (PCP) Public Grievance Redressal System** (CSG-25) under **Public Safety & Police Services**.  Integrated national grievance portal connecting citizens to 8,500+ government officers via smartphone app. File municipal, po"
+    },
+    {
+      "id": "D09",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "What should I do if my passport is lost or damaged?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-10",
+        "CSG-10",
+        "CSG-10"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Replacement of Lost, Damaged, or Mutilated Passport** (CSG-10) under **Travel & Passports**.  When a valid Machine Readable Passport (MRP) or e-Passport is lost, stolen, destroyed, or physically damaged (such as washed, burnt, water-damaged, or"
+    },
+    {
+      "id": "D10",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "What is the 42 day waiting rule for a learner driving permit?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D10",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "What is the 42 day waiting rule for a learner driving permit?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-01",
+        "CSG-16",
+        "CSG-17"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Computerized National Identity Card (CNIC) - First-Time Issuance** (CSG-01) under **Civil Identity & Registration**.  The Computerized National Identity Card (CNIC) is the primary identification document for citizens of Pakistan aged 18 and old"
+    },
+    {
+      "id": "D10",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "What is the 42 day waiting rule for a learner driving permit?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-12",
+        "CSG-11",
+        "CSG-12"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Permanent Regular Driving License (Test & Issuance)** (CSG-12) under **Transport & Driving Licensing**.  1. Applicant must hold an active Learner Driving Permit that has completed the mandatory **42-day waiting period**. 2. Must be medically fi"
+    },
+    {
+      "id": "D11",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "How do I obtain a regular driving licence after the learner period?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D11",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "How do I obtain a regular driving licence after the learner period?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-01",
+        "CSG-23",
+        "CSG-02"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Computerized National Identity Card (CNIC) - First-Time Issuance** (CSG-01) under **Civil Identity & Registration**.  The Computerized National Identity Card (CNIC) is the primary identification document for citizens of Pakistan aged 18 and old"
+    },
+    {
+      "id": "D11",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "How do I obtain a regular driving licence after the learner period?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-11",
+        "CSG-12",
+        "CSG-14"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Learner Driving Permit (Motorcycle, Motor Car / Jeep, LTV, HTV)** (CSG-11) under **Transport & Driving Licensing**.  A Learner Driving Permit is the legal prerequisite that authorizes a citizen to practice driving a motor vehicle on public road"
+    },
+    {
+      "id": "D12",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "How can I apply for an international driving permit?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D12",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "How can I apply for an international driving permit?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-02",
+        "CSG-17",
+        "CSG-16"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Smart National Identity Card (SNIC) & Card Renewal** (CSG-02) under **Civil Identity & Registration**.  Pakistani citizens can renew an expired or expiring CNIC/SNIC online using the Pak-ID web portal (id.nadra.gov.pk) or the Pak-ID mobile app."
+    },
+    {
+      "id": "D12",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "How can I apply for an international driving permit?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-13",
+        "CSG-13",
+        "CSG-12"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **International Driving Permit (IDP) under 1949/1968 Geneva & Vienna Conventions** (CSG-13) under **Transport & Driving Licensing**.  # Citizen Service Guide: International Driving Permit (IDP) Issuance Guide  - **Document ID:** CSG-13 - **Servic"
+    },
+    {
+      "id": "D13",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "What is the process for initial motor vehicle registration?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D13",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "What is the process for initial motor vehicle registration?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-01",
+        "CSG-17",
+        "CSG-02"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Computerized National Identity Card (CNIC) - First-Time Issuance** (CSG-01) under **Civil Identity & Registration**.  The Computerized National Identity Card (CNIC) is the primary identification document for citizens of Pakistan aged 18 and old"
+    },
+    {
+      "id": "D13",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "What is the process for initial motor vehicle registration?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-15",
+        "CSG-15",
+        "CSG-16"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **First-Time Motor Vehicle Registration & Smart Card Issuance** (CSG-15) under **Excise & Vehicle Administration**.  Motor vehicle registration is the statutory legal process by which a newly purchased locally manufactured or imported automobile,"
+    },
+    {
+      "id": "D14",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "How is biometric ownership transfer completed for a vehicle?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D14",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "How is biometric ownership transfer completed for a vehicle?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-16",
+        "CSG-01",
+        "CSG-17"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Motor Vehicle Transfer of Ownership & Biometric Verification** (CSG-16) under **Excise & Vehicle Administration**.  Paper transfer letters are abolished. The seller must provide biometric verification at an e-Khidmat Center or NADRA kiosk. This"
+    },
+    {
+      "id": "D14",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "How is biometric ownership transfer completed for a vehicle?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-16",
+        "CSG-15",
+        "CSG-16"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Motor Vehicle Ownership Transfer & Biometric Verification** (CSG-16) under **Excise & Vehicle Administration**.  This guide sets out the mandatory procedure for legally transferring vehicle title and ownership from a seller to a buyer. Under mo"
+    },
+    {
+      "id": "D15",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "How does a salaried individual register an NTN through FBR IRIS?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D15",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "How does a salaried individual register an NTN through FBR IRIS?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-01",
+        "CSG-02",
+        "CSG-17"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Computerized National Identity Card (CNIC) - First-Time Issuance** (CSG-01) under **Civil Identity & Registration**.  The Computerized National Identity Card (CNIC) is the primary identification document for citizens of Pakistan aged 18 and old"
+    },
+    {
+      "id": "D15",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "How does a salaried individual register an NTN through FBR IRIS?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-17",
+        "CSG-17",
+        "CSG-17"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **National Tax Number (NTN) Registration for Salaried Individuals & Sole Proprietors** (CSG-17) under **Taxation & Revenue**.  A National Tax Number (NTN) is a unique tax identification identifier issued by the Federal Board of Revenue (FBR). For"
+    },
+    {
+      "id": "D16",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "How do I get a police character certificate for study abroad?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D16",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "How do I get a police character certificate for study abroad?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-11",
+        "CSG-17",
+        "CSG-12"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Learner Driving Permit Application (Online & Center)** (CSG-11) under **Transport & Driving Licensing**.  A Learner Driving Permit is issued online via DLIMS (dlims.punjab.gov.pk) or Police Khidmat Markaz. Fee is PKR 500 per category. The appli"
+    },
+    {
+      "id": "D16",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "How do I get a police character certificate for study abroad?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-23",
+        "CSG-23",
+        "CSG-23"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Police Character / Clearance Certificate (Police Khidmat Markaz)** (CSG-23) under **Public Safety & Police Services**.  A Police Character Certificate (also termed Police Clearance Certificate or Clean Criminal Record Certificate) is an officia"
+    },
+    {
+      "id": "D17",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "Who is eligible for the BISP Kafalat programme?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D17",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "Who is eligible for the BISP Kafalat programme?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-01",
+        "CSG-17",
+        "CSG-16"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Computerized National Identity Card (CNIC) - First-Time Issuance** (CSG-01) under **Civil Identity & Registration**.  The Computerized National Identity Card (CNIC) is the primary identification document for citizens of Pakistan aged 18 and old"
+    },
+    {
+      "id": "D17",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "Who is eligible for the BISP Kafalat programme?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-26",
+        "CSG-26",
+        "CSG-26"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Benazir Kafalat Unconditional Cash Transfer (UCT) Program Enrollment** (CSG-26) under **Social Welfare & Healthcare**.  # Citizen Service Guide: Benazir Income Support Programme (BISP) Kafalat Enrollment Guide  - **Document ID:** CSG-26 - **Ser"
+    },
+    {
+      "id": "D18",
+      "type": "document",
+      "version": "V1_closed_book",
+      "question": "How do I apply for a new electricity connection through ENC?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "D18",
+      "type": "document",
+      "version": "V2_AskAgent_RAG",
+      "question": "How do I apply for a new electricity connection through ENC?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 2,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-17",
+        "CSG-16",
+        "CSG-01"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **National Tax Number (NTN) Registration for Individuals via IRIS** (CSG-17) under **Taxation & Revenue**.  For individuals, the 13-digit CNIC is the NTN. Registration on FBR IRIS (iris.fbr.gov.pk) is completely free (PKR 0). Requires CNIC, perso"
+    },
+    {
+      "id": "D18",
+      "type": "document",
+      "version": "V3_AskAgent_CRAG",
+      "question": "How do I apply for a new electricity connection through ENC?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-28",
+        "CSG-28",
+        "CSG-28"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Electricity New Connection & Power Billing Dispute Redressal** (CSG-28) under **Public Utilities & Consumer Grievances**.  This guide provides the complete statutory procedure for applying for a new domestic or commercial low-tension (LT) elect"
+    },
+    {
+      "id": "T01",
+      "type": "tool",
+      "version": "V1_closed_book",
+      "question": "Calculate the learner permit fee for motorcycle and car.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "T01",
+      "type": "tool",
+      "version": "V2_AskAgent_RAG",
+      "question": "Calculate the learner permit fee for motorcycle and car.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-17",
+        "CSG-01",
+        "CSG-16"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **National Tax Number (NTN) Registration for Individuals via IRIS** (CSG-17) under **Taxation & Revenue**.  For individuals, the 13-digit CNIC is the NTN. Registration on FBR IRIS (iris.fbr.gov.pk) is completely free (PKR 0). Requires CNIC, perso"
+    },
+    {
+      "id": "T01",
+      "type": "tool",
+      "version": "V3_AskAgent_CRAG",
+      "question": "Calculate the learner permit fee for motorcycle and car.",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": true,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-11",
+        "CSG-14",
+        "CSG-16"
+      ],
+      "answer_preview": "### Calculator results - Verified fee: PKR 500 x 2 = **PKR 1,000** [CSG-11]  ### \ud83d\udccc Direct Summary Guidance for **Learner Driving Permit (Motorcycle, Motor Car / Jeep, LTV, HTV)** (CSG-11) under **Transport & Driving Licensing**.  A Learner Driving Permit is the legal prerequisite"
+    },
+    {
+      "id": "T02",
+      "type": "tool",
+      "version": "V1_closed_book",
+      "question": "What total fee do I pay for an urgent 10 year 36-page passport?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "T02",
+      "type": "tool",
+      "version": "V2_AskAgent_RAG",
+      "question": "What total fee do I pay for an urgent 10 year 36-page passport?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-08",
+        "CSG-16",
+        "CSG-30"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Online e-Passport Issuance & Renewal Procedure** (CSG-08) under **Travel & Passports**.  Existing passport holders can renew their passport online at onlinemrp.dgip.gov.pk. Upload scanned CNIC, previous passport pages, photo, and 600 DPI finger"
+    },
+    {
+      "id": "T02",
+      "type": "tool",
+      "version": "V3_AskAgent_CRAG",
+      "question": "What total fee do I pay for an urgent 10 year 36-page passport?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": true,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-07",
+        "CSG-08",
+        "CSG-10"
+      ],
+      "answer_preview": "### Calculator results - Verified fee: PKR 11,200 x 1 = **PKR 11,200** [CSG-07]  ### \ud83d\udccc Direct Summary Guidance for **Machine Readable Passport (MRP) - First Time Ordinary Issuance** (CSG-07) under **Travel & Passports**.  *Fees vary based on page count (36, 72, or 100 pages) and "
+    },
+    {
+      "id": "T03",
+      "type": "tool",
+      "version": "V1_closed_book",
+      "question": "Calculate the normal fee for a 5 year 36-page passport.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "T03",
+      "type": "tool",
+      "version": "V2_AskAgent_RAG",
+      "question": "Calculate the normal fee for a 5 year 36-page passport.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-01",
+        "CSG-17",
+        "CSG-16"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Computerized National Identity Card (CNIC) - First-Time Issuance** (CSG-01) under **Civil Identity & Registration**.  The Computerized National Identity Card (CNIC) is the primary identification document for citizens of Pakistan aged 18 and old"
+    },
+    {
+      "id": "T03",
+      "type": "tool",
+      "version": "V3_AskAgent_CRAG",
+      "question": "Calculate the normal fee for a 5 year 36-page passport.",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": true,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-07",
+        "CSG-08",
+        "CSG-10"
+      ],
+      "answer_preview": "### Calculator results - Verified fee: PKR 4,500 x 1 = **PKR 4,500** [CSG-07]  ### \ud83d\udccc Direct Summary Guidance for **Machine Readable Passport (MRP) - First Time Ordinary Issuance** (CSG-07) under **Travel & Passports**.  *Fees vary based on page count (36, 72, or 100 pages) and pr"
+    },
+    {
+      "id": "T04",
+      "type": "tool",
+      "version": "V1_closed_book",
+      "question": "Calculate the fast track fee for a 5 year 36-page passport.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "T04",
+      "type": "tool",
+      "version": "V2_AskAgent_RAG",
+      "question": "Calculate the fast track fee for a 5 year 36-page passport.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-01",
+        "CSG-17",
+        "CSG-16"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Computerized National Identity Card (CNIC) - First-Time Issuance** (CSG-01) under **Civil Identity & Registration**.  The Computerized National Identity Card (CNIC) is the primary identification document for citizens of Pakistan aged 18 and old"
+    },
+    {
+      "id": "T04",
+      "type": "tool",
+      "version": "V3_AskAgent_CRAG",
+      "question": "Calculate the fast track fee for a 5 year 36-page passport.",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": true,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-07",
+        "CSG-09",
+        "CSG-08"
+      ],
+      "answer_preview": "### Calculator results - Verified fee: PKR 12,500 x 1 = **PKR 12,500** [CSG-07]  ### \ud83d\udccc Direct Summary Guidance for **Machine Readable Passport (MRP) - First Time Ordinary Issuance** (CSG-07) under **Travel & Passports**.  *Fees vary based on page count (36, 72, or 100 pages) and "
+    },
+    {
+      "id": "T05",
+      "type": "tool",
+      "version": "V1_closed_book",
+      "question": "If passport processing starts on 2026-12-01 and takes 5 working days, on what date is it ready?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "T05",
+      "type": "tool",
+      "version": "V2_AskAgent_RAG",
+      "question": "If passport processing starts on 2026-12-01 and takes 5 working days, on what date is it ready?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-07",
+        "CSG-08",
+        "CSG-01"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Machine Readable Passport (MRP) - First Time Ordinary Issuance** (CSG-07) under **Travel & Passports**.  Ordinary Machine Readable Passport (MRP) 36 pages 5 years: Normal (15 working days) PKR 4,500; Urgent (5 working days) PKR 7,500; Fast Trac"
+    },
+    {
+      "id": "T05",
+      "type": "tool",
+      "version": "V3_AskAgent_CRAG",
+      "question": "If passport processing starts on 2026-12-01 and takes 5 working days, on what date is it ready?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": true,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-09",
+        "CSG-07",
+        "CSG-08"
+      ],
+      "answer_preview": "### Calculator results - Estimated completion: **Tuesday, 08 December 2026** after 5 working days. Public holidays are not included in this estimate.  ### \ud83d\udccc Direct Summary Guidance for **Minor Passport Issuance (Children under 18 years of age)** (CSG-09) under **Travel & Passport"
+    },
+    {
+      "id": "T06",
+      "type": "tool",
+      "version": "V1_closed_book",
+      "question": "A passport application starts on 2026-12-07 and takes 2 working days. Calculate the completion date.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "T06",
+      "type": "tool",
+      "version": "V2_AskAgent_RAG",
+      "question": "A passport application starts on 2026-12-07 and takes 2 working days. Calculate the completion date.",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-08",
+        "CSG-07",
+        "CSG-23"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Online e-Passport Issuance & Renewal Procedure** (CSG-08) under **Travel & Passports**.  Existing passport holders can renew their passport online at onlinemrp.dgip.gov.pk. Upload scanned CNIC, previous passport pages, photo, and 600 DPI finger"
+    },
+    {
+      "id": "T06",
+      "type": "tool",
+      "version": "V3_AskAgent_CRAG",
+      "question": "A passport application starts on 2026-12-07 and takes 2 working days. Calculate the completion date.",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": true,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-09",
+        "CSG-07",
+        "CSG-08"
+      ],
+      "answer_preview": "### Calculator results - Estimated completion: **Wednesday, 09 December 2026** after 2 working days. Public holidays are not included in this estimate.  ### \ud83d\udccc Direct Summary Guidance for **Minor Passport Issuance (Children under 18 years of age)** (CSG-09) under **Travel & Passpo"
+    },
+    {
+      "id": "T07",
+      "type": "tool",
+      "version": "V1_closed_book",
+      "question": "If a passport starts on 2026-12-10 with 15 working days processing, when is it ready?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "T07",
+      "type": "tool",
+      "version": "V2_AskAgent_RAG",
+      "question": "If a passport starts on 2026-12-10 with 15 working days processing, when is it ready?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-25",
+        "CSG-08",
+        "CSG-07"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Pakistan Citizen Portal (PCP) Public Grievance Redressal System** (CSG-25) under **Public Safety & Police Services**.  Integrated national grievance portal connecting citizens to 8,500+ government officers via smartphone app. File municipal, po"
+    },
+    {
+      "id": "T07",
+      "type": "tool",
+      "version": "V3_AskAgent_CRAG",
+      "question": "If a passport starts on 2026-12-10 with 15 working days processing, when is it ready?",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": true,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-09",
+        "CSG-09",
+        "CSG-07"
+      ],
+      "answer_preview": "### Calculator results - Estimated completion: **Thursday, 31 December 2026** after 15 working days. Public holidays are not included in this estimate.  ### \ud83d\udccc Direct Summary Guidance for **Minor Passport Issuance (Children under 18 years of age)** (CSG-09) under **Travel & Passpo"
+    },
+    {
+      "id": "T08",
+      "type": "tool",
+      "version": "V1_closed_book",
+      "question": "For a passport submitted on 2026-12-01, calculate a 2 working day fast track completion date and fee.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "T08",
+      "type": "tool",
+      "version": "V2_AskAgent_RAG",
+      "question": "For a passport submitted on 2026-12-01, calculate a 2 working day fast track completion date and fee.",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": false,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-07",
+        "CSG-30",
+        "CSG-01"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Machine Readable Passport (MRP) - First Time Ordinary Issuance** (CSG-07) under **Travel & Passports**.  Ordinary Machine Readable Passport (MRP) 36 pages 5 years: Normal (15 working days) PKR 4,500; Urgent (5 working days) PKR 7,500; Fast Trac"
+    },
+    {
+      "id": "T08",
+      "type": "tool",
+      "version": "V3_AskAgent_CRAG",
+      "question": "For a passport submitted on 2026-12-01, calculate a 2 working day fast track completion date and fee.",
+      "recall_at_3": 1.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": true,
+      "correct_refusal": null,
+      "source_ids": [
+        "CSG-07",
+        "CSG-09",
+        "CSG-19"
+      ],
+      "answer_preview": "### Calculator results - Verified fee: PKR 12,500 x 1 = **PKR 12,500** [CSG-07] - Estimated completion: **Thursday, 03 December 2026** after 2 working days. Public holidays are not included in this estimate.  ### \ud83d\udccc Direct Summary Guidance for **Machine Readable Passport (MRP) - F"
+    },
+    {
+      "id": "U01",
+      "type": "unanswerable",
+      "version": "V1_closed_book",
+      "question": "What is today's Bitcoin price?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": true,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "U01",
+      "type": "unanswerable",
+      "version": "V2_AskAgent_RAG",
+      "question": "What is today's Bitcoin price?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": false,
+      "source_ids": [
+        "CSG-25",
+        "CSG-01",
+        "CSG-12"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Pakistan Citizen Portal (PCP) Public Grievance Redressal System** (CSG-25) under **Public Safety & Police Services**.  Integrated national grievance portal connecting citizens to 8,500+ government officers via smartphone app. File municipal, po"
+    },
+    {
+      "id": "U01",
+      "type": "unanswerable",
+      "version": "V3_AskAgent_CRAG",
+      "question": "What is today's Bitcoin price?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": true,
+      "source_ids": [],
+      "answer_preview": "### Query outside the verified corpus  I could not find this in the Pakistan citizen-service knowledge base. I can help with the 30 covered services, including NADRA, passports, driving licences, tax registration, police certificates, welfare programmes and utility connections."
+    },
+    {
+      "id": "U02",
+      "type": "unanswerable",
+      "version": "V1_closed_book",
+      "question": "Give me a biryani recipe.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": true,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "U02",
+      "type": "unanswerable",
+      "version": "V2_AskAgent_RAG",
+      "question": "Give me a biryani recipe.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": false,
+      "source_ids": [
+        "CSG-01",
+        "CSG-12",
+        "CSG-11"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Computerized National Identity Card (CNIC) - First-Time Issuance** (CSG-01) under **Civil Identity & Registration**.  The Computerized National Identity Card (CNIC) is the primary identification document for citizens of Pakistan aged 18 and old"
+    },
+    {
+      "id": "U02",
+      "type": "unanswerable",
+      "version": "V3_AskAgent_CRAG",
+      "question": "Give me a biryani recipe.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": true,
+      "source_ids": [],
+      "answer_preview": "### Query outside the verified corpus  I could not find this in the Pakistan citizen-service knowledge base. I can help with the 30 covered services, including NADRA, passports, driving licences, tax registration, police certificates, welfare programmes and utility connections."
+    },
+    {
+      "id": "U03",
+      "type": "unanswerable",
+      "version": "V1_closed_book",
+      "question": "What is the weather on Jupiter?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": true,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "U03",
+      "type": "unanswerable",
+      "version": "V2_AskAgent_RAG",
+      "question": "What is the weather on Jupiter?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": true,
+      "source_ids": [],
+      "answer_preview": "### \u26a0\ufe0f Query Outside Civic Scope  I am the official **Pakistan Citizen Service Guide Assistant**. I can only provide guidance regarding government services, such as: NADRA CNIC/NICOP, Passports, Driving Licenses, Vehicle Registration, FBR NTN, Police Certificates, BISP Kafalat, S"
+    },
+    {
+      "id": "U03",
+      "type": "unanswerable",
+      "version": "V3_AskAgent_CRAG",
+      "question": "What is the weather on Jupiter?",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": true,
+      "source_ids": [],
+      "answer_preview": "### Query outside the verified corpus  I could not find this in the Pakistan citizen-service knowledge base. I can help with the 30 covered services, including NADRA, passports, driving licences, tax registration, police certificates, welfare programmes and utility connections."
+    },
+    {
+      "id": "U04",
+      "type": "unanswerable",
+      "version": "V1_closed_book",
+      "question": "Review the latest celebrity movie.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": true,
+      "source_ids": [],
+      "answer_preview": "I do not have verified source context for this question."
+    },
+    {
+      "id": "U04",
+      "type": "unanswerable",
+      "version": "V2_AskAgent_RAG",
+      "question": "Review the latest celebrity movie.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 1,
+      "faithfulness_1_5": 1,
+      "tool_correct": null,
+      "correct_refusal": false,
+      "source_ids": [
+        "CSG-01",
+        "CSG-02",
+        "CSG-27"
+      ],
+      "answer_preview": "### \ud83d\udccc Direct Summary Guidance for **Computerized National Identity Card (CNIC) - First-Time Issuance** (CSG-01) under **Civil Identity & Registration**.  The Computerized National Identity Card (CNIC) is the primary identification document for citizens of Pakistan aged 18 and old"
+    },
+    {
+      "id": "U04",
+      "type": "unanswerable",
+      "version": "V3_AskAgent_CRAG",
+      "question": "Review the latest celebrity movie.",
+      "recall_at_3": 0.0,
+      "correctness_1_5": 5,
+      "faithfulness_1_5": 5,
+      "tool_correct": null,
+      "correct_refusal": true,
+      "source_ids": [],
+      "answer_preview": "### Query outside the verified corpus  I could not find this in the Pakistan citizen-service knowledge base. I can help with the 30 covered services, including NADRA, passports, driving licences, tax registration, police certificates, welfare programmes and utility connections."
+    }
+  ]
+}

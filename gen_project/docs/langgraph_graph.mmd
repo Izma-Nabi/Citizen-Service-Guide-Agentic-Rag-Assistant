@@ -1,0 +1,18 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+    START([START]) --> router;
+    router -. retrieval .-> retrieval_agent;
+    router -. tools_and_retrieval .-> tool_agent;
+    router -. out_of_scope .-> safe_refusal;
+    tool_agent --> retrieval_agent;
+    retrieval_agent -. relevant .-> answer_agent;
+    retrieval_agent -. weak evidence .-> corrective_query;
+    corrective_query -->|maximum 2 retries| retrieval_agent;
+    answer_agent --> verifier_agent;
+    verifier_agent -. verified .-> END([END]);
+    verifier_agent -. unsupported .-> safe_refusal;
+    safe_refusal --> END;

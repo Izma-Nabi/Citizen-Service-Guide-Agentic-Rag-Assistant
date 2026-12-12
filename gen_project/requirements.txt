@@ -1,0 +1,12 @@
+# Pakistan Citizen Service Guide AI (Track 3 - Option 1)
+# -----------------------------------------------------
+# Core assignment dependencies
+langgraph>=1.0.0
+chromadb==0.5.23
+
+# Interfaces and optional cloud generation
+streamlit>=1.35.0
+google-genai>=1.0.0
+
+# Optional alternative to Chroma's bundled ONNX all-MiniLM-L6-v2 model
+sentence-transformers>=3.0.0

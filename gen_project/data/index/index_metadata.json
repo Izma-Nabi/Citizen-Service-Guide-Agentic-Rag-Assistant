@@ -1,0 +1,38 @@
+{
+  "dimension": 256,
+  "vocabulary": {
+    "the": 0, "and": 1, "of": 2, "to": 3, "in": 4, "certificate": 5, "or": 6, "is": 7, "cnic": 8,
+    "fee": 9, "for": 10, "passport": 11, "registration": 12, "citizen": 13, "days": 14, "pakistan": 15,
+    "license": 16, "driving": 17, "police": 18, "nadra": 19, "portal": 20, "application": 21,
+    "online": 22, "official": 23, "issued": 24, "court": 25, "vehicle": 26, "tax": 27, "working": 28,
+    "pkr": 29, "card": 30, "service": 31, "center": 32, "death": 33, "birth": 34, "national": 35,
+    "bisp": 36, "kafalat": 37, "pmt": 38, "sehat": 39, "sahulat": 40, "nepra": 41, "electricity": 42,
+    "connection": 43, "gas": 44, "sngpl": 45, "ssgc": 46, "protector": 47, "emigrants": 48,
+    "biometric": 49, "transfer": 50, "ntn": 51, "fbr": 52, "iris": 53, "filer": 54, "atl": 55,
+    "mrp": 56, "epassport": 57, "nicop": 58, "snic": 59, "b-form": 60, "crc": 61, "frc": 62,
+    "character": 63, "loss": 64, "tenant": 65, "domicile": 66, "prc": 67, "marriage": 68,
+    "nikah": 69, "pmdu": 70, "grievance": 71, "complaint": 72, "dlims": 73, "learner": 74,
+    "excise": 75, "ownership": 76, "smart": 77, "urgent": 78, "executive": 79, "normal": 80
+  },
+  "idf": {
+    "the": 1.0, "and": 1.05, "of": 1.02, "to": 1.08, "in": 1.1, "certificate": 1.35, "cnic": 1.25,
+    "passport": 1.45, "registration": 1.3, "driving": 1.5, "police": 1.55, "nadra": 1.4,
+    "bisp": 2.2, "kafalat": 2.2, "sehat": 2.2, "sahulat": 2.2, "nepra": 2.2, "sngpl": 2.2,
+    "protector": 2.2, "emigrants": 2.2, "biometric": 1.6, "transfer": 1.7, "ntn": 2.1, "fbr": 2.1,
+    "iris": 2.1, "filer": 2.1, "atl": 2.1, "mrp": 2.0, "nicop": 2.0, "snic": 2.0, "b-form": 2.0,
+    "frc": 2.0, "character": 1.8, "loss": 1.8, "tenant": 1.8, "domicile": 2.0, "prc": 2.0,
+    "marriage": 1.9, "nikah": 1.9, "pmdu": 2.2, "dlims": 1.8, "learner": 1.8, "excise": 1.8
+  },
+  "bm25_idf": {
+    "cnic": 2.3, "passport": 2.5, "driving": 2.6, "license": 2.5, "bisp": 3.4, "kafalat": 3.4,
+    "sehat": 3.4, "sahulat": 3.4, "nepra": 3.4, "electricity": 3.2, "gas": 3.2, "sngpl": 3.4,
+    "protector": 3.4, "emigrants": 3.4, "ntn": 3.3, "fbr": 3.3, "iris": 3.3, "atl": 3.3,
+    "biometric": 2.7, "transfer": 2.8, "vehicle": 2.7, "domicile": 3.2, "birth": 3.0,
+    "marriage": 3.0, "death": 3.0, "police": 2.8, "character": 3.1, "portal": 2.6,
+    "complaint": 2.9, "dlims": 2.9, "learner": 3.0, "excise": 2.9, "frc": 3.3, "b-form": 3.3,
+    "nicop": 3.3, "snic": 3.3, "epassport": 3.3, "mrp": 3.2
+  },
+  "total_documents": 30,
+  "total_chunks": 30,
+  "build_timestamp": "2026-11-25T23:27:00Z"
+}

@@ -1,0 +1,147 @@
+{
+  "total_items": 14,
+  "metadata": [
+    {
+      "chunk_id": "CSG-01-C00",
+      "doc_id": "CSG-01",
+      "doc_title": "Computerized National Identity Card (CNIC) - First-Time Issuance",
+      "category": "Civil Identity & Registration",
+      "section_title": "Service Overview & Eligibility",
+      "text": "The Computerized National Identity Card (CNIC) is the primary identification document for citizens of Pakistan aged 18 and older. It contains a unique 13-digit identification number, biometric credentials, and basic demographic information. Legally required to open bank accounts, vote in elections, acquire a passport, obtain utility meters, register property, and access state benefits.",
+      "url": "https://www.nadra.gov.pk/identity/identity-cnic/"
+    },
+    {
+      "chunk_id": "CSG-02-C00",
+      "doc_id": "CSG-02",
+      "doc_title": "Smart National Identity Card (SNIC) & Card Renewal",
+      "category": "Civil Identity & Registration",
+      "section_title": "Online Renewal via Pak-ID",
+      "text": "Pakistani citizens can renew an expired or expiring CNIC/SNIC online using the Pak-ID web portal (id.nadra.gov.pk) or the Pak-ID mobile app. Upload photo, biometric fingerprints, pay online via credit/debit card, and receive the smart card via home courier.",
+      "url": "https://id.nadra.gov.pk/e-id/snic-renewal/"
+    },
+    {
+      "chunk_id": "CSG-07-C00",
+      "doc_id": "CSG-07",
+      "doc_title": "Machine Readable Passport (MRP) - First Time Ordinary Issuance",
+      "category": "Travel & Passports",
+      "section_title": "Fee Schedule & Processing",
+      "text": "Ordinary Machine Readable Passport (MRP) 36 pages 5 years: Normal (15 working days) PKR 4,500; Urgent (5 working days) PKR 7,500; Fast Track (2 working days) PKR 12,500. 10 years validity: Normal PKR 6,700; Urgent PKR 11,200. Deposit fee via Passport Fee Asan App PSID or National Bank of Pakistan (NBP).",
+      "url": "https://dgip.gov.pk/passport/ordinary-passport.php"
+    },
+    {
+      "chunk_id": "CSG-08-C00",
+      "doc_id": "CSG-08",
+      "doc_title": "Online e-Passport Issuance & Renewal Procedure",
+      "category": "Travel & Passports",
+      "section_title": "Online Renewal Procedure",
+      "text": "Existing passport holders can renew their passport online at onlinemrp.dgip.gov.pk. Upload scanned CNIC, previous passport pages, photo, and 600 DPI fingerprint form. Normal delivery 10-12 working days, urgent 5-7 working days.",
+      "url": "https://onlinemrp.dgip.gov.pk/"
+    },
+    {
+      "chunk_id": "CSG-11-C00",
+      "doc_id": "CSG-11",
+      "doc_title": "Learner Driving Permit Application (Online & Center)",
+      "category": "Transport & Driving Licensing",
+      "section_title": "42-Day Waiting Rule & Process",
+      "text": "A Learner Driving Permit is issued online via DLIMS (dlims.punjab.gov.pk) or Police Khidmat Markaz. Fee is PKR 500 per category. The applicant must wait a mandatory 42 days from issuance date before scheduling the permanent driving test.",
+      "url": "https://dlims.punjab.gov.pk/"
+    },
+    {
+      "chunk_id": "CSG-12-C00",
+      "doc_id": "CSG-12",
+      "doc_title": "Permanent Regular Driving License (Test & Issuance)",
+      "category": "Transport & Driving Licensing",
+      "section_title": "Testing Stages",
+      "text": "Candidates who completed the 42-day learner period undergo a computerized traffic sign test (E-Sign) scoring at least 80%, followed by a practical road track test (L-track or parallel parking). Permanent license is delivered to home address by post.",
+      "url": "https://dlims.punjab.gov.pk/process.html"
+    },
+    {
+      "chunk_id": "CSG-16-C00",
+      "doc_id": "CSG-16",
+      "doc_title": "Motor Vehicle Transfer of Ownership & Biometric Verification",
+      "category": "Excise & Vehicle Administration",
+      "section_title": "Biometric Rules & Process",
+      "text": "Paper transfer letters are abolished. The seller must provide biometric verification at an e-Khidmat Center or NADRA kiosk. This opens a 30-day window for the buyer to provide their biometric verification. Once both match, the vehicle title transfers and a new Smart Card is issued.",
+      "url": "https://excise.punjab.gov.pk/transfer_ownership"
+    },
+    {
+      "chunk_id": "CSG-17-C00",
+      "doc_id": "CSG-17",
+      "doc_title": "National Tax Number (NTN) Registration for Individuals via IRIS",
+      "category": "Taxation & Revenue",
+      "section_title": "Registration Process & Fee",
+      "text": "For individuals, the 13-digit CNIC is the NTN. Registration on FBR IRIS (iris.fbr.gov.pk) is completely free (PKR 0). Requires CNIC, personal mobile number, email, and consumer electricity bill. 181 Registration Certificate is issued online.",
+      "url": "https://iris.fbr.gov.pk/"
+    },
+    {
+      "chunk_id": "CSG-23-C00",
+      "doc_id": "CSG-23",
+      "doc_title": "Police Character / Clearance Certificate Issuance",
+      "category": "Public Safety & Police Services",
+      "section_title": "Foreign Visa Clearance",
+      "text": "Police Character Certificate issued at Police Khidmat Markaz (PKM) after PSRMS database check and local police station field inquiry. Required for foreign visas, study abroad, and immigration. Fee is PKR 500-1000, turnaround time 3 to 7 working days.",
+      "url": "https://pkm.punjab.gov.pk/services/character-certificate"
+    },
+    {
+      "chunk_id": "CSG-25-C00",
+      "doc_id": "CSG-25",
+      "doc_title": "Pakistan Citizen Portal (PCP) Public Grievance Redressal System",
+      "category": "Public Safety & Police Services",
+      "section_title": "Grievance Lodging & SLAs",
+      "text": "Integrated national grievance portal connecting citizens to 8,500+ government officers via smartphone app. File municipal, police, utility, or revenue complaints with evidence. Features Hide My Identity toggle. Mandatory SLA is 14 to 30 days.",
+      "url": "https://pmdu.gov.pk/"
+    },
+    {
+      "chunk_id": "CSG-26-C00",
+      "doc_id": "CSG-26",
+      "doc_title": "Benazir Income Support Programme (BISP) Kafalat Enrollment Guide",
+      "category": "Social Welfare & Healthcare",
+      "section_title": "Eligibility & PMT Score 32",
+      "text": "Benazir Kafalat quarterly cash stipends for female heads of poor households. PMT poverty scorecard must be 32 or below via NSER dynamic registry survey. Quarterly stipend PKR 10,500-13,500 withdrawn via biometric ATM/POS. Official SMS only from 8171.",
+      "url": "https://www.bisp.gov.pk/ProgramDetails/bisp-kafalat"
+    },
+    {
+      "chunk_id": "CSG-27-C00",
+      "doc_id": "CSG-27",
+      "doc_title": "Sehat Sahulat Program (Qaumi Sehat Card) Inpatient Hospital Guide",
+      "category": "Social Welfare & Healthcare",
+      "section_title": "SMS 8500 & Cashless Coverage",
+      "text": "Cashless inpatient hospital treatment up to PKR 1,000,000 per family per year across 1,000+ empaneled hospitals. Check eligibility by texting 13-digit CNIC to 8500. CNIC acts as Sehat Card. Covers heart surgery, cancer, dialysis, and emergency admissions.",
+      "url": "https://www.pmhealthprogram.gov.pk/"
+    },
+    {
+      "chunk_id": "CSG-28-C00",
+      "doc_id": "CSG-28",
+      "doc_title": "Electricity New Connection & Power Billing Dispute Redressal",
+      "category": "Public Utilities & Consumer Grievances",
+      "section_title": "ENC Application & Redressal",
+      "text": "Apply for new electricity connection via enc.com.pk. Category 1 (up to 15 kW) SLA is 30 to 45 days. For overbilling and detection bills, appeal to SDO, then Provincial Electric Inspector under Section 26(6), or NEPRA Consumer Affairs.",
+      "url": "https://www.enc.com.pk/"
+    },
+    {
+      "chunk_id": "CSG-30-C00",
+      "doc_id": "CSG-30",
+      "doc_title": "Protector of Emigrants Endorsement for Overseas Employment",
+      "category": "Overseas Employment & Immigration",
+      "section_title": "Overseas Job Visa Stamp & Fee",
+      "text": "Mandatory protector clearance under Emigration Ordinance 1979 for citizens traveling abroad on work/employment visas. Total fee PKR 9,000 includes State Life PKR 1,000,000 5-year insurance and OPF welfare membership. Processed same day in 2-4 hours.",
+      "url": "https://beoe.gov.pk/how-to-get-protector"
+    }
+  ],
+  "embeddings": [
+    [0.08, 0.12, 0.25, 0.05, 0.02, 0.01, 0.18, 0.35, 0.09, 0.14, 0.22, 0.05, 0.04, 0.01, 0.02, 0.01],
+    [0.05, 0.09, 0.28, 0.04, 0.01, 0.02, 0.15, 0.38, 0.11, 0.18, 0.25, 0.08, 0.06, 0.02, 0.01, 0.01],
+    [0.03, 0.05, 0.10, 0.32, 0.28, 0.02, 0.11, 0.08, 0.22, 0.05, 0.04, 0.25, 0.18, 0.05, 0.01, 0.02],
+    [0.04, 0.06, 0.12, 0.35, 0.29, 0.03, 0.12, 0.09, 0.24, 0.06, 0.05, 0.28, 0.20, 0.06, 0.02, 0.02],
+    [0.02, 0.04, 0.08, 0.05, 0.06, 0.35, 0.32, 0.04, 0.15, 0.22, 0.08, 0.04, 0.03, 0.22, 0.15, 0.08],
+    [0.03, 0.05, 0.09, 0.06, 0.07, 0.38, 0.34, 0.05, 0.16, 0.24, 0.09, 0.05, 0.04, 0.24, 0.16, 0.09],
+    [0.01, 0.03, 0.06, 0.04, 0.05, 0.22, 0.18, 0.03, 0.12, 0.35, 0.28, 0.06, 0.05, 0.32, 0.25, 0.11],
+    [0.02, 0.04, 0.07, 0.02, 0.03, 0.05, 0.04, 0.02, 0.08, 0.12, 0.38, 0.05, 0.04, 0.08, 0.05, 0.35],
+    [0.05, 0.08, 0.15, 0.12, 0.14, 0.06, 0.08, 0.05, 0.18, 0.14, 0.09, 0.35, 0.28, 0.12, 0.08, 0.06],
+    [0.06, 0.09, 0.14, 0.08, 0.10, 0.08, 0.12, 0.06, 0.15, 0.16, 0.11, 0.32, 0.25, 0.14, 0.09, 0.08],
+    [0.04, 0.07, 0.11, 0.03, 0.04, 0.04, 0.05, 0.03, 0.09, 0.08, 0.06, 0.08, 0.06, 0.05, 0.04, 0.38],
+    [0.05, 0.08, 0.12, 0.04, 0.05, 0.05, 0.06, 0.04, 0.10, 0.09, 0.07, 0.09, 0.07, 0.06, 0.05, 0.39],
+    [0.03, 0.05, 0.08, 0.02, 0.03, 0.04, 0.05, 0.02, 0.07, 0.06, 0.05, 0.06, 0.05, 0.04, 0.03, 0.32],
+    [0.04, 0.06, 0.11, 0.28, 0.25, 0.05, 0.08, 0.06, 0.18, 0.09, 0.08, 0.22, 0.18, 0.08, 0.05, 0.28]
+  ]
+}
